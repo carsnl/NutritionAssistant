@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">lai_32238436_nutritrack</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_home">Home</string>
+    <string name="title_activity_questionnaire">Questionnaire</string>
+    <string name="title_activity_insights">Insights</string>
+    <string name="title_activity_landing">Landing</string>
+    <string name="title_activity_register">Register</string>
+    <string name="results_placeholder">Generate a new message by clicking the button above!</string>
+    <string name="login_note">This app is only for pre-registered users. Please have your ID and phone number handy before continuing.</string>
+</resources>
